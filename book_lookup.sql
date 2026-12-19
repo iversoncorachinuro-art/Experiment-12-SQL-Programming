@@ -1,3 +1,5 @@
+-- Experiment 12
+-- Updated version: Book lookup procedure
 USE library_lab;
 
 DROP PROCEDURE IF EXISTS e12_book_lookup;
